@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+
+:root {
+  --text: #1b181e;
+  --text-h: #131218;
+  --bg: #ffffff;
+  --border: #e5e4e7;
+  --code-bg: #f4f3ec;
+  --accent: #6366f1;
+
+  --accent-bg: rgba(99, 102, 241, 0.12);
+  --accent-border: rgba(99, 102, 241, 0.4);
+
+  --shadow:
+    rgba(0, 0, 0, 0.1) 0px 10px 15px -3px,
+    rgba(0, 0, 0, 0.05) 0px 4px 6px -2px;
+
+  --sans: system-ui, "Segoe UI", Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font-family: var(--sans);
+  font-size: 18px;
+  line-height: 145%;
+
+  letter-spacing: 0.18px;
+
+  color: var(--text);
+  background: var(--bg);
+
+  color-scheme: light dark;
+
+  text-rendering: optimizeLegibility;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--text-h);
+  font-weight: 500;
+}
+
+h1 {
+  font-size: 56px;
+  letter-spacing: -1.6px;
+
+  margin: 32px 0;
+}
+
+h2 {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+p {
+  margin: 0;
+}
+
+
+.calendar-accent {
+  background: var(--accent);
+}
+
+.calendar-accent-text {
+  color: var(--accent);
+}
+
+.calendar-accent-border {
+  border-color: var(--accent);
+}
+
+.range-highlight {
+  background: var(--accent-bg);
+}
+
+.range-edge {
+  background: var(--accent);
+  color: white;
+}
+.calendar-card {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+
+  transition: all 0.25s ease;
+}
+
+.notes-panel textarea {
+  resize: none;
+  transition: 0.2s ease;
+}
+
+.notes-panel textarea:focus {
+  outline: none;
+
+  border-color: var(--accent);
+
+  box-shadow:
+    0 0 0 2px var(--accent-bg);
+}
+
+
+.month-nav-btn:hover {
+  transform: scale(1.15);
+
+  color: var(--accent);
+
+  transition: 0.2s ease;
+}
+
+@media (max-width: 1024px) {
+  :root {
+    font-size: 16px;
+  }
+
+  h1 {
+    font-size: 36px;
+    margin: 20px 0;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+}
